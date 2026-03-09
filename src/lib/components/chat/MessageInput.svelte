@@ -605,7 +605,7 @@
 
 					if (uploadedFile.error) {
 						console.warn('File upload warning:', uploadedFile.error);
-						toast.warning(uploadedFile.error);
+						// toast.warning(uploadedFile.error);
 					}
 
 					fileItem.status = 'uploaded';
